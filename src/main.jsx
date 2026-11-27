@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import logo from '../assets/te-llevo-peru.svg';
+import logo from '../assets/te-llevo-peru-opcion-2.svg';
 import './styles.css';
 
 const STORE_URL = 'https://kafkatech.online/accesorios-kafka/stores?id=16';
@@ -134,7 +134,7 @@ function Header() {
       <header className="site-header">
         <div className="container header-inner">
           <a className="brand" href="#inicio" onClick={() => setMenuOpen(false)}>
-            <img src={logo} alt="Te Llevo Perú, inicio" width="404" height="120" />
+            <img src={logo} alt="Te Llevo Perú, inicio" width="318" height="124" />
           </a>
           <button
             className="menu-toggle"
@@ -337,7 +337,7 @@ function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <a className="brand" href="#inicio"><img src={logo} alt="Te Llevo Perú, inicio" width="404" height="120" /></a>
+            <a className="brand" href="#inicio"><img src={logo} alt="Te Llevo Perú, inicio" width="318" height="124" /></a>
             <p>Acercamos los dulces tradicionales del norte peruano a tu mesa.</p>
           </div>
           <nav className="footer-links" aria-label="Navegación del pie de página">
